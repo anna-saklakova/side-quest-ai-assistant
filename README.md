@@ -1,19 +1,57 @@
-# Sidequest
+# Sidequest — make it your thing
 
-A small AI tool for hobby builders who want to stop overthinking and make something of their own.
+An AI companion that helps hobby builders turn a vague idea into a small project they can start building.
 
-Describe an idea, explore existing solutions, and find a personal twist worth building. Sidequest helps you choose a small project and take a concrete first step—not predict business success.
+## Why Sidequest exists
 
-## How it works
+AI coding tools make it easier to build software, but deciding *what* to build can still be difficult. An idea may feel too vague, too big, or already covered by an existing product. Research can become another reason to postpone starting.
 
-1. Share an idea, an annoyance, or an area of interest.
-2. Choose Soft (default, 2–4 questions) or Hard (8–10). The full questionnaire is generated from your initial idea and shown one question at a time; pick multiple options and add your thoughts. One question asks where you want to realize the idea.
-3. Review an inspiring 80–120 word mini-pitch grounded in the saved initial idea analysis and questionnaire answers, then confirm it and explore up to four source-backed solutions relevant to your idea and available where you want to realize it; “Not important” removes the geographic restriction.
-4. Compare companies in a table: source-backed implemented features and developed ideas linked to each company. Unconfirmed feature gaps are labeled.
-5. Tick individual ideas from either column across companies and optionally add a comment.
-6. Get one coherent MVP scoped to a single evening, a self-contained prompt for the working first version, and practical steps to try it, show it to a potential user, and learn from their response. A separate product roadmap outlines later features, technical work, and evidence that justifies each expansion.
+Sidequest helps people move through that uncertainty: clarify an idea, learn from existing solutions, choose the parts that matter to them, and leave with a concrete first version to make.
 
-The interface and AI responses are in English. Ideas can be entered in any language.
+## Who it is for
+
+Sidequest is for curious people building something of their own: a personal tool, a creative experiment, or a small side project. It is especially useful for people who want to work with an AI coding assistant but need help turning their interests into a focused brief.
+
+The intended outcome is a project that feels worth trying and is small enough to begin in one evening. Commercial demand and business success still need separate evidence.
+
+## What was built
+
+A working web MVP takes users from an initial thought to a practical build brief:
+
+- **Personalized discovery:** a short or detailed questionnaire generated from the user's idea.
+- **An editable mini-pitch:** a clear description of the proposed product, audience, and everyday use.
+- **Research with sources:** up to four relevant existing solutions, taking the intended location into account.
+- **Feature-level comparison:** users can select individual features and suggested adaptations across solutions.
+- **One focused MVP:** the selected ideas become a coherent first version scoped to an evening.
+- **A ready-to-copy build prompt:** a self-contained brief for Codex, Claude, Lovable, or another AI builder.
+- **A way to learn next:** concrete completion criteria, three practical steps to try the result with a potential user, and a roadmap tied to evidence.
+
+### Product choices
+
+The experience uses a guided flow so each decision informs the next. Users confirm the pitch before research and choose the elements they want before an MVP is generated.
+
+Existing products serve as inspiration. Source-backed features and AI-generated opportunities are distinguished, and an unconfirmed feature gap is labeled. The final output keeps the first version small and moves larger ambitions into a separate roadmap.
+
+The product hypothesis is that this combination can help people move from browsing and overthinking to trying a first version. This repository demonstrates the implemented experience; it does not report measured adoption or validation of that hypothesis.
+
+## Try it
+
+**[Open Sidequest](https://my-sidequest.vercel.app/)** — the hosted web app.
+
+1. Describe an idea, an everyday annoyance, or an area you would like to explore.
+2. Choose **Soft** for 2–4 questions or **Hard** for 8–10. Answer the questions and choose where you want to bring the idea to life.
+3. Review and edit your mini-pitch, then confirm it to start research.
+4. Explore the comparison and select individual features or ideas you would like to combine. Add a comment if you want to steer the result.
+5. Get your MVP plan and copy its build prompt into your preferred AI builder.
+6. Build the first version, try its main scenario, and use the suggested next steps to learn from a potential user.
+
+The interface and AI responses are in English. You can enter your idea in any language. Sidequest prepares the brief; you build the resulting project in a separate tool.
+
+## Hackathon context
+
+Sidequest was created by **[Anna Saklakova](https://www.linkedin.com/in/anna-saklakova/)** for the **GTM Hackaton**, under the project context **GTM Hackaton – Side quest**.
+
+The result is a deployed, interactive MVP covering idea discovery, research, feature selection, and a handoff to an AI builder. The repository contains the application source, automated checks, and deployment instructions.
 
 ## Run locally
 
