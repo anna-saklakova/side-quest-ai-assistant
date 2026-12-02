@@ -49,7 +49,7 @@ The interface and AI responses are in English. You can enter your idea in any la
 
 ## Hackathon context
 
-Sidequest was created by **[Anna Saklakova](https://www.linkedin.com/in/anna-saklakova/)** for the **GTM Hackaton**, under the project context **GTM Hackaton – Side quest**.
+Sidequest was created by **[Anna Saklakova](https://www.linkedin.com/in/anna-saklakova/)** for a hackathon with **[AI Builders Club](https://aibuilders.club/)**.
 
 The result is a deployed, interactive MVP covering idea discovery, research, feature selection, and a handoff to an AI builder. The repository contains the application source, automated checks, and deployment instructions.
 
