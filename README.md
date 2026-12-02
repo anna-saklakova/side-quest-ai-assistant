@@ -10,7 +10,7 @@ Working web MVP · English interface · Built for hobby builders
 
 </div>
 
-![Sidequest: make it your thing. An illustrative card turns a small idea into a first version to build.](docs/preview.svg)
+[![Sidequest: make it your thing. An illustrative card turns a small idea into a first version to build.](docs/preview.svg)](https://my-sidequest.vercel.app/)
 
 An AI companion that helps hobby builders turn a vague idea into a small project they can start building.
 
