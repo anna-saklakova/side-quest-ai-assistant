@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title description">
+  <title id="title">Sidequest</title>
+  <desc id="description">Make it your thing. From a rough idea to a build-ready brief. An illustrative card represents the journey from an idea to a first version.</desc>
+  <rect width="1200" height="380" rx="24" fill="#faf9f6"/>
+  <circle cx="1070" cy="40" r="180" fill="#e8e0ff"/>
+  <circle cx="800" cy="360" r="140" fill="#f0ebff"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="54" y="58" width="34" height="34" rx="10" fill="#7044ed"/>
+    <path d="M71 64V86 M60 75H82 M63 67L79 83 M63 83L79 67" stroke="#fff" stroke-width="3"/>
+    <text x="104" y="86" font-size="24" font-weight="700" fill="#242039">Sidequest</text>
+    <text x="56" y="178" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#242039">Make it</text>
+    <text x="56" y="240" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#7044ed">your thing.</text>
+    <text x="59" y="300" font-size="20" fill="#716d80">From a rough idea to a build-ready brief.</text>
+    <rect x="666" y="77" width="470" height="240" rx="22" fill="#d9cdef" opacity="0.55"/>
+    <rect x="660" y="69" width="470" height="240" rx="22" fill="#fff" stroke="#e6e3ed"/>
+    <text x="692" y="110" font-size="14" font-weight="700" letter-spacing="1.6" fill="#716d80">YOUR FIRST VERSION</text>
+    <path d="M1080 91L1085 104L1098 109L1085 114L1080 127L1075 114L1062 109L1075 104Z" fill="#7044ed"/>
+    <text x="692" y="170" font-size="29" font-weight="700" fill="#242039">A small idea.</text>
+    <text x="692" y="211" font-size="29" font-weight="700" fill="#7044ed">A clear next step.</text>
+    <rect x="692" y="247" width="220" height="33" rx="16.5" fill="#e3f86b"/>
+    <text x="710" y="269" font-size="16" font-weight="700" fill="#242039">Ready to start building</text>
+    <path d="M1022 264H1087 M1077 254L1087 264L1077 274" fill="none" stroke="#7044ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
