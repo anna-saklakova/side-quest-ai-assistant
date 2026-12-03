@@ -1,4 +1,4 @@
-export const models = {fast:process.env.MODEL_FAST||'gpt-5.4-mini',research:process.env.MODEL_RESEARCH||'gpt-6.2-astra'};
+export const models = {fast:'gpt-5.4-mini',research:'gpt-5.4-mini'};
 const str={type:'string'};
 const arr=items=>({type:'array',items});
 const obj=properties=>({type:'object',properties,required:Object.keys(properties),additionalProperties:false});
